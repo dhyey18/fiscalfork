@@ -37,8 +37,8 @@ const FOUNDERS: Founder[] = [
     quote: "[Quote to be supplied]",
     bio: "Leads the firm and its client relationships, and sets how engagements are scoped, staffed and delivered across the firm's international practice.",
     focus: ["Client strategy", "Firm direction", "Hospitality"],
-    photo: "/shubham-brahmbhatt.jpg",
-    photoAspect: "1000 / 1205",
+    photo: "/shubham-brahmbhatt-2.jpeg",
+    photoAspect: "1133 / 1280",
     linkedin:
       "https://in.linkedin.com/in/shubham-brahmbhatt-728a63303?utm_source=share&utm_medium=member_mweb&utm_campaign=share_via&utm_content=profile",
   },
@@ -60,6 +60,8 @@ const FOUNDERS: Founder[] = [
     quote: "[Quote to be supplied]",
     bio: "Oversees the financial side of client work: management reporting, cash flow, job and location level costing, and the CFO advisory engagements.",
     focus: ["Management reporting", "Cash flow", "CFO advisory"],
+    photo: "/rushabh-shah.jpeg",
+    photoAspect: "1133 / 1280",
   },
 ];
 
